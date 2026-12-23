@@ -2,7 +2,20 @@
 
 在 Windows 上整理本地 PowerPoint 文件。按文件名、目录或页内文字搜索，预览命中页面，收藏到任务空间，也可以查找内容完全相同的副本。
 
-## 下载 0.5.15 测试版
+## 下载 0.5.17 搜索优化版（测试集验证）
+
+仅供 Windows x64 测试环境使用，尚未通过完整公测验收，程序未签名。请在隔离环境中使用文稿副本。两个版本任选其一。
+
+| 类型 | 直接下载 | SHA-256 |
+| --- | --- | --- |
+| 安装版 | [Setup.exe](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.17-m7-search/PptRobot-0.5.17-m7-search-Setup.exe) | 956032887690a3c189563ae1dbbe371d3bf8f05a0cfc0b499eb3630fad08b5c2 |
+| 便携版 | [portable.zip](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.17-m7-search/PptRobot-0.5.17-m7-search-win-x64-portable.zip) | 29412477ba4ac398a2f41de0fc1970e2cf2edc88faa1c009b207774750326931 |
+
+[本次验证重点及校验文件](https://github.com/realrobert41-blip/ppt-robot-releases/releases/tag/v0.5.17-m7-search) · [历史版本](https://github.com/realrobert41-blip/ppt-robot-releases/releases)
+
+便携版请完整解压后运行 PptRobot.App.exe。请勿下载 GitHub 自动生成的 Source code 压缩包。
+
+## 上一版 0.5.15 测试版
 
 [查看所有测试版本](https://github.com/realrobert41-blip/ppt-robot-releases/releases)
 
