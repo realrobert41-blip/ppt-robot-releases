@@ -2,16 +2,16 @@
 
 在 Windows 上整理本地 PowerPoint 文件。按文件名、目录或页内文字搜索，预览命中页面，收藏到任务空间，也可以查找内容完全相同的副本。
 
-## 下载 0.5.19 整盘扫描与按页预览测试版
+## 下载 0.5.21 整盘扫描与侧栏预览修复版
 
 适用于 Windows 11 x64，可免登录下载。仅供测试集验证，尚未通过完整公测验收。两个包均未签名，请遵守所在组织的软件安装要求，使用隔离测试环境和文稿副本。
 
 | 版本 | 文件 | SHA-256 |
 | --- | --- | --- |
-| 安装版 | [Setup.exe](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.19-discovery-preview/PptRobot-0.5.19-discovery-preview-Setup.exe) | 31a98abe582cc92de28539a970eaa5142543fddc7de196ead4abedd3ffea083e |
-| 便携版 | [portable.zip](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.19-discovery-preview/PptRobot-0.5.19-discovery-preview-win-x64-portable.zip) | fc354b169b8f872a3292a386d8eb4459ae49327f796fd3789262f1115f50c120 |
+| 安装版 | [Setup.exe](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.21-sidebar-fix/PptRobot-0.5.21-sidebar-fix-Setup.exe) | 02edb3f96d2cc74f6f8c0a2475f1acbb67b1735c3ad281f94fa1d744ede1e700 |
+| 便携版 | [portable.zip](https://github.com/realrobert41-blip/ppt-robot-releases/releases/download/v0.5.21-sidebar-fix/PptRobot-0.5.21-sidebar-fix-win-x64-portable.zip) | 9fae159cb2f6e8ac645dba76450086e60375479ac41c263bbbce210196e93686 |
 
-[本版说明与校验文件](https://github.com/realrobert41-blip/ppt-robot-releases/releases/tag/v0.5.19-discovery-preview) · [历史版本](https://github.com/realrobert41-blip/ppt-robot-releases/releases) · [提交问题](https://github.com/realrobert41-blip/ppt-robot-releases/issues/new)
+[本版说明与校验文件](https://github.com/realrobert41-blip/ppt-robot-releases/releases/tag/v0.5.21-sidebar-fix) · [历史版本](https://github.com/realrobert41-blip/ppt-robot-releases/releases) · [提交问题](https://github.com/realrobert41-blip/ppt-robot-releases/issues/new)
 
 下载后可用 PowerShell 的 Get-FileHash 核对 SHA-256。校验不一致时请勿运行。GitHub 自动生成的 Source code 压缩包不含应用程序。
 
@@ -24,9 +24,8 @@
 
 ## 版本变化
 
-0.5.19 将文件发现和正文索引分开。多级目录中的文稿分批入库，停止后保留已提交的结果，重新扫描从根目录开始。扫描会跳过系统目录、重解析点及已排除目录。遇到无法读取的路径会提示数量。
-
-快速预览可在正文索引完成前调用桌面版 PowerPoint，按需生成当前页和相邻页的原图。可用时先显示内嵌封面或本地图文简化预览，复杂图表和母版可能与原稿不同。文字大纲默认折叠。
+- 修正拼音首字母索引越界。文件名或目录名含“座”“鑫”等字时，扫描可继续，原始中文名称保留。
+- 修正旧封面导致的预览错配。侧栏按当前文稿内容绘制，按文件、修订和页码匹配缓存。预览标题显示文件名，悬停可核对完整路径。复杂图表和母版请以 PowerPoint 原图为准。
 
 ## 反馈
 
